@@ -1,0 +1,24 @@
+# Vectora backend dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+pydantic==2.10.3
+httpx==0.28.1
+
+# ── Vector index backends ──────────────────────────────────────────────────────
+# KDTree (scipy) — fast for lower-dimensional embeddings
+scipy==1.14.1
+numpy==2.2.0
+
+# HNSW (hnswlib) — sub-linear approximate nearest-neighbour for large stores
+hnswlib==0.8.0
+
+# ── Embedding providers (install whichever you use) ────────────────────────────
+openai==1.57.4                  # for OPENAI_API_KEY
+google-generativeai==0.8.3      # for GEMINI_API_KEY
+
+# ── Web search fallback ────────────────────────────────────────────────────────
+duckduckgo_search==7.3.0
