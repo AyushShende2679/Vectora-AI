@@ -1,11 +1,11 @@
-# Vectora v2 — AI Vector Search
+# Vectora  — AI Vector Search
 
 A self-contained local RAG (Retrieval-Augmented Generation) app.  
 Embed documents, search them semantically, and ask AI questions over your own content.
 
 ---
 
-## What's new in v2
+## What's new in Vectora
 
 | Fix | Detail |
 |-----|--------|
