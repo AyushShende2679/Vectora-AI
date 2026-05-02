@@ -10,8 +10,8 @@ httpx==0.28.1
 
 # ── Vector index backends ──────────────────────────────────────────────────────
 # KDTree (scipy) — fast for lower-dimensional embeddings
-scipy==1.14.1
-numpy==2.2.0
+scipy==1.13.1
+numpy==1.26.4
 
 # HNSW (hnswlib) — sub-linear approximate nearest-neighbour for large stores
 hnswlib==0.8.0
